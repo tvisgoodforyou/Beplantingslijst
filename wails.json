@@ -2,5 +2,5 @@
   "$schema": "https://wails.io/schemas/config.v2.json",
   "name": "Beplantingslijst",
   "outputfilename": "Beplantingslijst",
-  "info": { "productName": "Beplantingslijst", "companyName": "tvisgood4you", "productVersion": "1.6.0", "copyright": "© 2026 tvisgood4you", "comments": "Beplantingslijsten maken en exporteren" }
+  "info": { "productName": "Beplantingslijst", "companyName": "tvisgood4you", "productVersion": "1.6.1", "copyright": "© 2026 tvisgood4you", "comments": "Beplantingslijsten maken en exporteren" }
 }
