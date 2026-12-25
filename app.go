@@ -43,7 +43,7 @@ const (
 	versie = "1.6.0" // gelijk houden met wails.json
 	maker  = "tvisgood4you"
 	// Adres van de Buy Me a Coffee-pagina; zolang dit leeg is, toont de app geen knop.
-	koffieURL = ""
+	koffieURL = "https://buymeacoffee.com/tvisgood4you"
 )
 
 type Begin struct {

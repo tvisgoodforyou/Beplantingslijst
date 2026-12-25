@@ -9,9 +9,7 @@ Windows-programma om beplantingslijsten te maken en te exporteren.
 - Exporteer naar Excel, PDF, Word, CSV of DXF
 - Bekijk foto's en beschrijvingen van Wikimedia Commons en Wikipedia (internet nodig)
 
-<!-- Buy Me a Coffee: vervang JOUWNAAM en haal deze commentaartekens weg.
-[☕ Buy me a coffee](https://buymeacoffee.com/JOUWNAAM)
--->
+[☕ Buy me a coffee](https://buymeacoffee.com/tvisgood4you)
 
 ## Zelf bouwen
 
