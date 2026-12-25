@@ -1,0 +1,464 @@
+Acer campestre|Veldesdoorn|Boom|800-1200|mei|geelgroen|zon tot halfschaduw|0|5|zlk|dn|tsbm
+Acer palmatum|Japanse esdoorn|Boom|300-600|mei|roodpaars|halfschaduw|0|6|zlv|nv|tp
+Amelanchier lamarckii|Krentenboompje|Boom|400-600|apr-mei|wit|zon tot halfschaduw|0|4|zlkv|dnv|tsbm
+Betula pendula|Ruwe berk|Boom|1500-2000|apr|geelgroen|zon|0|2|zlv|dnv|tsbm
+Betula utilis var. jacquemontii|Himalayaberk|Boom|800-1200|apr|geel|zon|0|5|zlk|nv|ts
+Carpinus betulus 'Fastigiata'|Zuilhaagbeuk|Boom|1000-1500|apr-mei|groen|zon tot halfschaduw|0|5|zlk|nv|ts
+Crataegus laevigata 'Paul's Scarlet'|Rode meidoorn|Boom|400-600|mei|rood|zon|0|5|zlk|nv|tsk
+Gleditsia triacanthos 'Sunburst'|Valse christusdoorn|Boom|800-1000|jun|groenwit|zon|0|5|zlk|dn|ts
+Liquidambar styraciflua|Amberboom|Boom|1000-2000|mei|groen|zon|0|6|zlk|nv|ts
+Magnolia kobus|Beverboom|Boom|600-1000|mrt-apr|wit|zon tot halfschaduw|0|5|zlk|nv|ts
+Malus 'Evereste'|Sierappel|Boom|400-600|apr-mei|wit|zon|0|5|zlk|nv|ts
+Parrotia persica|Perzisch ijzerhout|Boom|500-800|feb-mrt|rood|zon tot halfschaduw|0|5|zlk|n|ts
+Prunus avium|Zoete kers|Boom|1500-2000|apr-mei|wit|zon|0|4|zlk|n|tsbm
+Prunus serrula|Tibetaanse kers|Boom|500-800|apr-mei|wit|zon|0|6|zlk|n|ts
+Pyrus calleryana 'Chanticleer'|Sierpeer|Boom|800-1200|apr|wit|zon|0|5|zlk|dnv|ts
+Quercus robur|Zomereik|Boom|2000-3000|mei|groen|zon|0|5|zlk|nv|sbm
+Sorbus aucuparia|Wilde lijsterbes|Boom|800-1200|mei|wit|zon tot halfschaduw|0|3|zlv|dnv|tsbm
+Tilia cordata|Winterlinde|Boom|2000-2500|jul|geelwit|zon tot halfschaduw|0|4|zlk|nv|tsbm
+Buddleja davidii|Vlinderstruik|Heester|200-300|jul-sep|paars|zon|1|6|zlk|dn|tsk
+Callicarpa bodinieri 'Profusion'|Schoonvrucht|Heester|150-250|jul-aug|lila|zon tot halfschaduw|1|6|zlk|n|t
+Chaenomeles japonica|Japanse kwee|Heester|80-120|mrt-apr|oranjerood|zon tot halfschaduw|3|5|zlk|dn|ts
+Choisya ternata|Mexicaanse oranjebloesem|Heester|100-200|mei-jun|wit|zon tot halfschaduw|2|8|zl|dn|tp
+Cornus alba 'Sibirica'|Witte kornoelje|Heester|150-250|mei-jun|wit|zon tot halfschaduw|1|3|zlkv|nvt|tsw
+Cornus mas|Gele kornoelje|Heester|300-500|feb-mrt|geel|zon tot halfschaduw|1|5|zlk|dn|tsbm
+Cornus sanguinea|Rode kornoelje|Heester|200-400|mei-jun|wit|zon tot halfschaduw|1|5|zlk|nv|tsbm
+Corylus avellana|Hazelaar|Heester|300-500|jan-mrt|geel|zon tot halfschaduw|1|4|zlk|nv|tbm
+Cotinus coggygria 'Royal Purple'|Pruikenboom|Heester|200-300|jun-jul|roze|zon|1|5|zlk|dn|ts
+Deutzia gracilis|Bruidsbloem|Heester|60-100|mei-jun|wit|zon tot halfschaduw|3|5|zlk|n|tp
+Euonymus alatus|Kardinaalsmuts|Heester|150-250|mei-jun|geelgroen|zon tot halfschaduw|1|4|zlk|n|ts
+Euonymus europaeus|Wilde kardinaalsmuts|Heester|300-500|mei-jun|groenwit|zon tot halfschaduw|1|4|zlk|nv|tsbm
+Hamamelis × intermedia 'Pallida'|Toverhazelaar|Heester|200-400|jan-feb|geel|zon tot halfschaduw|1|5|zl|nv|t
+Hydrangea arborescens 'Annabelle'|Hortensia|Heester|100-150|jul-sep|wit|halfschaduw|2|4|zlk|nv|tp
+Hydrangea macrophylla|Bolhortensia|Heester|100-150|jul-sep|blauw/roze|halfschaduw|2|6|zlv|nv|tkp
+Hydrangea paniculata 'Limelight'|Pluimhortensia|Heester|150-250|jul-sep|groenwit|zon tot halfschaduw|1|4|zlk|nv|tp
+Hydrangea quercifolia|Eikenbladhortensia|Heester|100-200|jul-aug|wit|halfschaduw|1|5|zlk|nv|t
+Ilex crenata|Japanse hulst|Heester|100-200|mei-jun|wit|zon tot schaduw|3|6|zlk|nv|tsp
+Kolkwitzia amabilis|Koninginnestruik|Heester|200-300|mei-jun|roze|zon|1|5|zlk|n|t
+Lavandula angustifolia 'Hidcote'|Lavendel|Heester|30-50|jun-aug|paarsblauw|zon|7|5|zl|d|tskrp
+Mahonia aquifolium|Mahoniestruik|Heester|80-120|mrt-mei|geel|zon tot schaduw|3|5|zlk|dn|tsb
+Osmanthus × burkwoodii|Schijnhulst|Heester|150-300|apr-mei|wit|zon tot halfschaduw|1|6|zlk|n|tp
+Philadelphus coronarius|Boerenjasmijn|Heester|200-300|mei-jun|wit|zon tot halfschaduw|1|5|zlk|n|t
+Pieris japonica|Rotsheide|Heester|100-200|mrt-apr|wit|halfschaduw|2|6|zv|nv|tp
+Potentilla fruticosa|Struikganzerik|Heester|60-100|jun-okt|geel|zon|4|3|zlk|dnv|ts
+Prunus spinosa|Sleedoorn|Heester|200-400|mrt-apr|wit|zon|1|5|zlk|dn|tkbm
+Ribes sanguineum|Rode ribes|Heester|150-250|mrt-apr|roze|zon tot halfschaduw|1|6|zlk|n|t
+Rosa canina|Hondsroos|Roos|200-300|jun|lichtroze|zon|1|4|zlk|dn|tkbm
+Rosa rugosa|Rimpelroos|Roos|100-150|jun-sep|roze|zon|3|3|zl|dn|tsk
+Rosa 'Schneewittchen'|Trosroos|Roos|60-100|jun-okt|wit|zon|5|5|lk|n|tsp
+Sambucus nigra|Gewone vlier|Heester|300-600|mei-jun|wit|zon tot halfschaduw|1|5|zlk|nv|tbm
+Sarcococca hookeriana var. humilis|Vleesbes|Heester|30-60|jan-mrt|wit|halfschaduw tot schaduw|6|6|zlk|n|tsp
+Skimmia japonica 'Rubella'|Skimmia|Heester|60-100|mrt-mei|wit|halfschaduw tot schaduw|4|7|zlv|nv|tp
+Spiraea japonica|Japanse spirea|Heester|60-100|jun-aug|roze|zon tot halfschaduw|4|4|zlk|n|ts
+Syringa vulgaris|Gewone sering|Heester|300-500|mei|lila|zon|1|4|zlk|dn|t
+Viburnum × bodnantense 'Dawn'|Wintersneeuwbal|Heester|200-300|nov-mrt|roze|zon tot halfschaduw|1|6|zlk|nv|t
+Viburnum opulus|Gelderse roos|Heester|200-400|mei-jun|wit|zon tot halfschaduw|1|4|zlkv|nvt|tbwm
+Viburnum tinus|Laurierachtige sneeuwbal|Heester|150-250|nov-apr|wit|zon tot halfschaduw|1|8|zlk|n|tkp
+Weigela florida|Weigelia|Heester|150-250|mei-jun|roze|zon tot halfschaduw|1|5|zlk|n|ts
+Buxus sempervirens|Palmboompje|Haag|30-200|apr-mei|geelgroen|zon tot schaduw|0|6|zlk|dn|tsp
+Carpinus betulus|Haagbeuk|Haag|100-400|apr-mei|groen|zon tot halfschaduw|0|5|zlk|nv|tsbm
+Crataegus monogyna|Eenstijlige meidoorn|Haag|100-400|mei-jun|wit|zon tot halfschaduw|0|5|zlk|dnv|tkbm
+Fagus sylvatica|Beuk|Haag|100-400|apr-mei|groen|zon tot halfschaduw|0|5|zl|n|tb
+Ligustrum ovalifolium|Haagliguster|Haag|100-250|jul|wit|zon tot halfschaduw|0|6|zlk|dn|tsk
+Ligustrum vulgare|Wilde liguster|Haag|100-300|jun-jul|wit|zon tot halfschaduw|0|5|zlk|dn|tkbm
+Prunus laurocerasus 'Rotundifolia'|Laurierkers|Haag|150-300|apr-mei|wit|zon tot schaduw|0|7|zlk|nv|ts
+Taxus baccata|Gewone taxus|Haag|50-400|mrt-apr|geel|zon tot schaduw|0|6|zlk|dn|tsb
+Clematis montana|Bosrank|Klimplant|500-800|mei-jun|wit/roze|zon tot halfschaduw|0|6|zlk|nv|t
+Hedera helix|Klimop|Klimplant|tot 2000|sep-okt|geelgroen|zon tot schaduw|0|5|zlk|dnv|tsb
+Hydrangea anomala subsp. petiolaris|Klimhortensia|Klimplant|400-1000|jun-jul|wit|halfschaduw tot schaduw|0|5|zlk|nv|t
+Lonicera periclymenum|Wilde kamperfoelie|Klimplant|300-500|jun-sep|geelwit|zon tot halfschaduw|0|5|zlk|nv|tbm
+Parthenocissus tricuspidata 'Veitchii'|Wilde wingerd|Klimplant|tot 1500|jun-jul|groen|zon tot schaduw|0|5|zlk|dn|ts
+Trachelospermum jasminoides|Toscaanse jasmijn|Klimplant|200-500|jun-aug|wit|zon tot halfschaduw|0|8|zl|n|tp
+Wisteria sinensis|Blauweregen|Klimplant|600-1000|mei|blauwpaars|zon|0|6|zlk|n|t
+Achillea millefolium|Duizendblad|Vaste plant|40-80|jun-sep|wit|zon|7|3|zlk|dn|tkm
+Achillea 'Moonshine'|Duizendblad|Vaste plant|50-60|jun-aug|geel|zon|7|4|zl|dn|tr
+Aconitum carmichaelii 'Arendsii'|Monnikskap|Vaste plant|100-130|sep-okt|blauw|halfschaduw|6|3|lk|nv|tb
+Actaea simplex 'Brunette'|Zilverkaars|Vaste plant|120-180|sep-okt|wit|halfschaduw|4|4|lkv|nv|tb
+Agastache 'Blue Fortune'|Dropplant|Vaste plant|70-90|jul-sep|paarsblauw|zon|7|6|zl|dn|tp
+Allium 'Summer Beauty'|Sierui|Vaste plant|40-50|jul-aug|lilaroze|zon|9|5|zlk|dn|tsr
+Amsonia tabernaemontana|Blauwe ster|Vaste plant|60-90|mei-jun|lichtblauw|zon tot halfschaduw|6|4|zlk|nv|t
+Anemone × hybrida 'Honorine Jobert'|Herfstanemoon|Vaste plant|80-120|aug-okt|wit|zon tot halfschaduw|6|5|zlk|nv|t
+Aquilegia vulgaris|Wilde akelei|Vaste plant|50-80|mei-jun|blauwpaars|zon tot halfschaduw|9|4|zlk|nv|tb
+Aruncus dioicus|Geitenbaard|Vaste plant|120-180|jun-jul|roomwit|halfschaduw|3|4|zlkv|nv|tbw
+Aster × frikartii 'Mönch'|Aster|Vaste plant|70-90|jul-okt|lilablauw|zon|6|5|zlk|n|t
+Astilbe chinensis var. taquetii 'Superba'|Pluimspirea|Vaste plant|80-120|jul-aug|roze|halfschaduw|6|4|zlkv|nv|tw
+Astrantia major|Zeeuws knoopje|Vaste plant|50-70|jun-aug|wit/roze|zon tot halfschaduw|7|4|lk|nv|tb
+Bergenia cordifolia|Schoenlappersplant|Vaste plant|30-45|mrt-mei|roze|zon tot schaduw|7|3|zlk|dnv|ts
+Brunnera macrophylla 'Jack Frost'|Kaukasische vergeet-mij-nietje|Vaste plant|30-40|apr-mei|blauw|halfschaduw|7|3|zlk|nv|tb
+Calamintha nepeta|Bergsteentijm|Vaste plant|30-50|jul-okt|witlila|zon|9|5|zl|dn|trp
+Centranthus ruber|Spoorbloem|Vaste plant|50-80|jun-sep|rozerood|zon|7|6|zlk|d|tskr
+Coreopsis verticillata|Meisjesogen|Vaste plant|40-60|jun-sep|geel|zon|8|4|zl|dn|t
+Digitalis purpurea|Vingerhoedskruid|Vaste plant|100-150|jun-jul|paarsroze|halfschaduw|7|4|zlv|nv|tbm
+Echinacea purpurea|Rode zonnehoed|Vaste plant|70-100|jul-sep|paarsroze|zon|7|4|zlk|n|ts
+Echinops ritro|Kogeldistel|Vaste plant|80-100|jul-sep|blauw|zon|6|4|zlk|dn|tk
+Epimedium × perralchicum 'Frohnleiten'|Elfenbloem|Bodembedekker|20-35|apr-mei|geel|halfschaduw tot schaduw|9|5|zlk|dn|tsb
+Eryngium planum|Kruisdistel|Vaste plant|60-90|jul-aug|blauw|zon|7|4|zl|d|tk
+Euphorbia amygdaloides 'Purpurea'|Amandelwolfsmelk|Vaste plant|30-50|apr-mei|geelgroen|zon tot halfschaduw|8|6|zlk|dn|tb
+Eupatorium maculatum 'Atropurpureum'|Koninginnenkruid|Vaste plant|150-220|aug-sep|paarsroze|zon tot halfschaduw|3|4|lkv|nvt|tw
+Gaura lindheimeri|Prachtkaars|Vaste plant|60-100|jul-okt|wit|zon|7|7|zl|dn|tp
+Geranium macrorrhizum|Rotsooievaarsbek|Bodembedekker|25-40|mei-jul|roze|zon tot schaduw|8|4|zlk|dn|tsb
+Geranium 'Rozanne'|Ooievaarsbek|Vaste plant|40-50|jun-okt|blauwpaars|zon tot halfschaduw|6|5|zlk|nv|tsp
+Geum 'Totally Tangerine'|Nagelkruid|Vaste plant|50-80|mei-aug|oranje|zon tot halfschaduw|7|5|zlk|nv|t
+Helenium 'Moerheim Beauty'|Zonnekruid|Vaste plant|80-100|jul-sep|bruinrood|zon|7|4|lk|nv|t
+Helleborus orientalis|Kerstroos|Vaste plant|30-45|feb-apr|wit/roze|halfschaduw|7|5|zlk|n|tbp
+Hemerocallis 'Stella de Oro'|Daglelie|Vaste plant|30-40|jun-sep|geel|zon tot halfschaduw|7|4|zlk|nv|ts
+Heuchera 'Palace Purple'|Purperklokje|Vaste plant|30-60|jun-aug|wit|zon tot halfschaduw|8|4|zlk|n|tp
+Hosta sieboldiana 'Elegans'|Hartlelie|Vaste plant|60-90|jun-jul|witlila|halfschaduw tot schaduw|4|3|zlkv|nv|twp
+Iris sibirica|Siberische lis|Vaste plant|70-100|mei-jun|blauwpaars|zon tot halfschaduw|7|4|lkv|nvt|tw
+Knautia macedonica|Beemdkroon|Vaste plant|50-80|jun-sep|dieprood|zon|7|5|zlk|dn|t
+Leucanthemum vulgare|Gewone margriet|Vaste plant|40-70|mei-jul|wit|zon|8|3|zlk|dn|tm
+Liatris spicata|Lampenpoetser|Vaste plant|60-90|jul-aug|paarsroze|zon|9|4|zlk|n|t
+Lythrum salicaria|Grote kattenstaart|Vaste plant|80-150|jun-sep|paarsroze|zon tot halfschaduw|6|4|zlkv|vt|twm
+Monarda 'Cambridge Scarlet'|Bergamotplant|Vaste plant|80-100|jul-aug|rood|zon tot halfschaduw|7|4|lk|nv|t
+Nepeta × faassenii|Kattenkruid|Vaste plant|30-50|mei-sep|lavendelblauw|zon|7|4|zl|dn|tsr
+Nepeta racemosa 'Walker's Low'|Kattenkruid|Vaste plant|50-60|mei-sep|paarsblauw|zon|6|4|zl|dn|ts
+Origanum vulgare|Wilde marjolein|Kruid|30-60|jul-sep|lichtroze|zon|9|5|zlk|dn|tkmrp
+Paeonia lactiflora 'Sarah Bernhardt'|Pioenroos|Vaste plant|80-100|jun|roze|zon|3|3|lk|n|t
+Penstemon digitalis 'Husker Red'|Schildpadbloem|Vaste plant|60-80|jun-jul|wit|zon|7|4|zlk|dn|t
+Persicaria amplexicaulis 'Firetail'|Duizendknoop|Vaste plant|90-120|jul-okt|rood|zon tot halfschaduw|4|5|zlk|nv|tsw
+Phlomis russeliana|Brandkruid|Vaste plant|70-100|jun-jul|geel|zon tot halfschaduw|6|5|zlk|dn|ts
+Phlox paniculata|Vlambloem|Vaste plant|80-120|jul-sep|roze/wit|zon tot halfschaduw|6|4|lk|nv|t
+Pulmonaria 'Blue Ensign'|Longkruid|Vaste plant|25-30|mrt-mei|blauw|halfschaduw|9|4|zlk|nv|tb
+Rudbeckia fulgida var. sullivantii 'Goldsturm'|Zonnehoed|Vaste plant|60-70|aug-okt|geel|zon|7|4|zlk|nv|ts
+Salvia nemorosa 'Caradonna'|Salie|Vaste plant|50-70|jun-sep|paars|zon|8|5|zlk|dn|ts
+Sanguisorba officinalis|Grote pimpernel|Vaste plant|80-120|jun-sep|donkerrood|zon|6|4|lkv|nv|twm
+Sedum 'Herbstfreude'|Hemelsleutel|Vaste plant|40-60|aug-okt|roze|zon|7|4|zlk|dn|tskp
+Stachys byzantina|Ezelsoor|Vaste plant|20-40|jun-aug|lilaroze|zon|8|4|zl|d|tkr
+Thalictrum aquilegiifolium|Akeleiruit|Vaste plant|80-120|mei-jul|lila|halfschaduw|6|5|lkv|nv|tbw
+Verbena bonariensis|IJzerhard|Vaste plant|100-150|jul-okt|paars|zon|7|8|zlk|dn|t
+Veronicastrum virginicum|Virginische ereprijs|Vaste plant|120-160|jul-sep|lichtblauw/wit|zon tot halfschaduw|5|3|lkv|nv|tw
+Ajuga reptans|Kruipend zenegroen|Bodembedekker|10-20|apr-jun|blauw|zon tot halfschaduw|11|4|zlkv|nv|tbm
+Alchemilla mollis|Vrouwenmantel|Bodembedekker|30-50|jun-jul|geelgroen|zon tot halfschaduw|7|4|zlk|nv|ts
+Asarum europaeum|Mansoor|Bodembedekker|5-15|mrt-mei|bruinrood|halfschaduw tot schaduw|11|5|lk|nv|tb
+Galium odoratum|Lievevrouwebedstro|Bodembedekker|15-25|apr-jun|wit|halfschaduw tot schaduw|11|5|zlkv|nv|tb
+Lamium maculatum|Gevlekte dovenetel|Bodembedekker|20-30|apr-jul|roze|halfschaduw|9|4|zlk|nv|tb
+Pachysandra terminalis|Dikkemanskruid|Bodembedekker|20-30|apr-mei|wit|halfschaduw tot schaduw|11|5|zlkv|nv|tsb
+Tiarella cordifolia|Schuimbloem|Bodembedekker|15-30|apr-jun|wit|halfschaduw tot schaduw|9|4|zlkv|nv|tb
+Vinca minor|Kleine maagdenpalm|Bodembedekker|10-20|mrt-mei|blauw|zon tot schaduw|11|4|zlk|nv|tsb
+Waldsteinia ternata|Goudaardbei|Bodembedekker|10-15|apr-mei|geel|zon tot schaduw|11|4|zlk|dnv|tsb
+Calamagrostis × acutiflora 'Karl Foerster'|Struisriet|Gras|120-180|jun-aug|geelbruin|zon|4|4|zlk|nv|ts
+Carex morrowii 'Ice Dance'|Zegge|Gras|25-40|apr-mei|geelbruin|halfschaduw tot schaduw|8|5|zlk|nv|tsp
+Carex pendula|Hangende zegge|Gras|60-120|mei-jun|bruin|halfschaduw tot schaduw|4|6|lkv|nvt|tbw
+Deschampsia cespitosa|Ruwe smele|Gras|60-120|jun-aug|geelbruin|zon tot halfschaduw|6|4|zlkv|nvt|tbwm
+Festuca glauca|Blauw schapengras|Gras|20-30|mei-jun|geelbruin|zon|11|4|zl|d|tkrp
+Hakonechloa macra|Japans berggras|Gras|30-50|aug-sep|groenbruin|halfschaduw|7|5|zlv|nv|tp
+Miscanthus sinensis 'Gracillimus'|Prachtriet|Gras|150-200|sep-okt|zilverbruin|zon|2|5|zlk|nv|ts
+Molinia caerulea|Pijpenstrootje|Gras|60-100|aug-sep|paarsbruin|zon tot halfschaduw|6|4|zlv|nvt|twm
+Panicum virgatum|Vingergras|Gras|100-150|jul-sep|roodbruin|zon|4|4|zlk|dn|ts
+Pennisetum alopecuroides 'Hameln'|Lampenpoetsersgras|Gras|50-70|aug-okt|geelbruin|zon|6|5|zlk|n|tsp
+Sesleria autumnalis|Blauwgras|Gras|30-50|aug-okt|witgroen|zon tot halfschaduw|8|5|zlk|dn|ts
+Stipa tenuissima|Vedergras|Gras|40-60|jun-aug|geelwit|zon|9|7|zl|d|tkrp
+Asplenium scolopendrium|Tongvaren|Varen|30-50|||halfschaduw tot schaduw|8|6|zlk|nv|tb
+Athyrium filix-femina|Wijfjesvaren|Varen|60-100|||halfschaduw tot schaduw|5|4|zlkv|nv|tbw
+Dryopteris filix-mas|Mannetjesvaren|Varen|60-120|||halfschaduw tot schaduw|5|4|zlkv|nv|tsb
+Matteuccia struthiopteris|Struisvaren|Varen|80-130|||halfschaduw tot schaduw|4|3|lkv|nvt|tbw
+Polystichum setiferum|Zachte naaldvaren|Varen|50-100|||halfschaduw tot schaduw|5|6|zlk|nv|tb
+Allium 'Purple Sensation'|Sierui|Bolgewas|70-90|mei-jun|paars|zon|15|4|zlk|dn|ts
+Allium sphaerocephalon|Kogellook|Bolgewas|50-80|jul-aug|purperrood|zon|40|5|zlk|dn|ts
+Anemone nemorosa|Bosanemoon|Bolgewas|10-20|mrt-apr|wit|halfschaduw|50|4|zlk|nv|tb
+Camassia leichtlinii|Prairielelie|Bolgewas|70-100|mei|blauw|zon tot halfschaduw|15|5|lk|nv|twm
+Crocus tommasinianus|Boerenkrokus|Bolgewas|5-10|feb-mrt|lila|zon tot halfschaduw|100|3|zlk|dn|tsbm
+Eranthis hyemalis|Winterakoniet|Bolgewas|5-10|jan-mrt|geel|halfschaduw|100|4|zlk|nv|tb
+Galanthus nivalis|Gewoon sneeuwklokje|Bolgewas|10-15|jan-mrt|wit|halfschaduw|100|3|zlk|nv|tbm
+Muscari armeniacum|Blauwe druifjes|Bolgewas|10-20|mrt-mei|blauw|zon tot halfschaduw|100|4|zlk|dn|ts
+Narcissus 'Tête-à-Tête'|Narcis|Bolgewas|15-20|feb-apr|geel|zon tot halfschaduw|60|4|zlk|n|tsp
+Scilla siberica|Oosterse sterhyacint|Bolgewas|10-15|mrt-apr|blauw|zon tot halfschaduw|100|2|zlk|n|tb
+Tulipa 'White Triumphator'|Tulp|Bolgewas|50-60|mei|wit|zon|40|4|zlk|dn|tsp
+Allium schoenoprasum|Bieslook|Kruid|20-40|mei-jul|lilaroze|zon|11|3|zlk|nv|tp
+Salvia officinalis|Echte salie|Kruid|40-60|jun-jul|paarsblauw|zon|6|6|zl|dn|tp
+Salvia rosmarinus|Rozemarijn|Kruid|60-120|mrt-mei|blauw|zon|4|8|zl|d|tkp
+Thymus vulgaris|Echte tijm|Kruid|15-30|mei-jul|lilaroze|zon|11|5|zl|d|trp
+Caltha palustris|Gewone dotterbloem|Waterplant|20-40|mrt-mei|geel|zon tot halfschaduw|7|3|lkv|vt|twm
+Iris pseudacorus|Gele lis|Waterplant|80-120|mei-jul|geel|zon tot halfschaduw|5|5|lkv|vt|twm
+Cosmos bipinnatus|Cosmea|Eenjarig|80-120|jun-okt|roze/wit|zon|7|10|zl|dn|tp
+Abies koreana|Koreaanse zilverspar|Conifeer|300-800|||zon tot halfschaduw|0|5|zl|nv|t
+Chamaecyparis lawsoniana|Californische cipres|Conifeer|1000-2000|||zon tot halfschaduw|0|6|zlk|nv|t
+× Cuprocyparis leylandii|Leylandcipres|Conifeer|1000-2000|||zon|0|6|zlk|dnv|tk
+Ginkgo biloba|Japanse notenboom|Boom|1500-2500|apr-mei|geelgroen|zon|0|4|zlk|dnv|ts
+Juniperus communis|Jeneverbes|Conifeer|100-500|||zon|0|3|zl|dn|tmr
+Larix decidua|Europese lork|Conifeer|2000-3500|||zon|0|3|zlk|nv|bm
+Metasequoia glyptostroboides|Watercipres|Conifeer|2000-3000|||zon|0|5|zlkv|nvt|sw
+Picea abies|Fijnspar|Conifeer|2000-4000|||zon tot halfschaduw|0|3|zlv|nv|b
+Picea omorika|Servische spar|Conifeer|1500-2500|||zon|0|4|zlk|nv|tb
+Pinus mugo|Bergden|Conifeer|100-400|||zon|1|3|zlk|dn|tkrp
+Pinus nigra|Zwarte den|Conifeer|2000-3000|||zon|0|5|zlk|dn|skb
+Pinus sylvestris|Grove den|Conifeer|1500-3000|||zon|0|3|zlv|dn|bkm
+Thuja occidentalis 'Smaragd'|Westerse levensboom|Conifeer|200-400|||zon tot halfschaduw|0|4|zlk|nv|t
+Thuja plicata|Reuzenlevensboom|Conifeer|1500-3000|||zon tot halfschaduw|0|5|zlk|nv|tb
+Tsuga heterophylla|Westelijke hemlockspar|Conifeer|2000-3500|||halfschaduw|0|6|zlv|nv|tb
+Taxodium distichum|Moerascipres|Conifeer|2000-3000|||zon|0|5|zlkv|vt|w
+Acer platanoides|Noorse esdoorn|Boom|1500-2500|apr|geelgroen|zon tot halfschaduw|0|3|zlk|nv|sb
+Acer pseudoplatanus|Gewone esdoorn|Boom|2000-3000|mei|geelgroen|zon tot halfschaduw|0|4|zlk|nv|skb
+Acer rubrum|Rode esdoorn|Boom|1200-2000|mrt-apr|rood|zon tot halfschaduw|0|3|zlv|nvt|sw
+Acer griseum|Papieresdoorn|Boom|500-900|mei|geelgroen|zon tot halfschaduw|0|5|zlk|n|t
+Aesculus hippocastanum|Witte paardenkastanje|Boom|2000-2500|mei|wit|zon|0|4|zlk|nv|s
+Aesculus × carnea 'Briotii'|Rode paardenkastanje|Boom|1000-1500|mei|rood|zon|0|5|zlk|nv|s
+Albizia julibrissin|Perzische slaapboom|Boom|400-700|jul-aug|roze|zon|0|7|zl|dn|tp
+Alnus glutinosa|Zwarte els|Boom|1500-2000|mrt|bruin|zon tot halfschaduw|0|3|zlkv|nvt|wbm
+Alnus incana|Witte els|Boom|1000-2000|mrt|bruin|zon tot halfschaduw|0|2|zlkv|dnvt|swb
+Castanea sativa|Tamme kastanje|Boom|2000-3000|jun-jul|roomwit|zon|0|5|zl|dn|tb
+Catalpa bignonioides|Trompetboom|Boom|1000-1500|jul|wit|zon|0|5|zlk|n|ts
+Cercidiphyllum japonicum|Hartjesboom|Boom|800-1500|apr|rood|zon tot halfschaduw|0|5|zlk|nv|t
+Cercis siliquastrum|Judasboom|Boom|400-800|apr-mei|roze|zon|0|6|zlk|dn|t
+Cornus kousa|Japanse grootbloemige kornoelje|Boom|400-700|jun|wit|zon tot halfschaduw|0|5|zl|nv|t
+Davidia involucrata|Vaantjesboom|Boom|1000-1500|mei-jun|wit|zon tot halfschaduw|0|6|lk|nv|t
+Fagus sylvatica 'Atropunicea'|Rode beuk|Boom|2000-3000|mei|groen|zon|0|5|zl|n|tb
+Fraxinus excelsior|Gewone es|Boom|2000-3500|apr|groen|zon|0|4|lk|nv|sbm
+Juglans regia|Walnoot|Boom|1500-2500|mei|groen|zon|0|5|zlk|n|t
+Koelreuteria paniculata|Blazenboom|Boom|600-1000|jul-aug|geel|zon|0|6|zlk|dn|ts
+Laburnum × watereri 'Vossii'|Goudenregen|Boom|500-700|mei-jun|geel|zon|0|5|zlk|dn|t
+Liriodendron tulipifera|Tulpenboom|Boom|2000-3000|jun-jul|geelgroen|zon|0|5|zlk|nv|ts
+Magnolia × soulangeana|Beverboom|Boom|400-700|apr-mei|roze|zon tot halfschaduw|0|5|zlk|nv|t
+Magnolia stellata|Stermagnolia|Heester|200-300|mrt-apr|wit|zon tot halfschaduw|1|5|zlk|nv|tp
+Malus sylvestris|Wilde appel|Boom|500-1000|apr-mei|wit|zon tot halfschaduw|0|4|lk|nv|bm
+Malus domestica 'Elstar'|Appel|Boom|300-600|apr-mei|wit|zon|0|5|lk|n|t
+Morus alba|Witte moerbei|Boom|800-1200|mei|groen|zon|0|5|zlk|dn|ts
+Platanus × hispanica|Gewone plataan|Boom|2000-3000|mei|groen|zon|0|6|zlk|dnv|s
+Populus nigra 'Italica'|Italiaanse populier|Boom|2000-3000|mrt-apr|rood|zon|0|4|zlk|nvt|sm
+Populus tremula|Ratelpopulier|Boom|1500-2500|mrt|bruin|zon|0|2|zlkv|dnv|bm
+Prunus cerasifera 'Nigra'|Kerspruim|Boom|400-700|mrt-apr|roze|zon|0|5|zlk|n|ts
+Prunus padus|Gewone vogelkers|Boom|600-1200|apr-mei|wit|zon tot halfschaduw|0|3|zlkv|nvt|bwm
+Prunus serrulata 'Kanzan'|Japanse sierkers|Boom|600-1000|apr-mei|roze|zon|0|5|zlk|n|ts
+Prunus domestica|Pruim|Boom|400-700|apr|wit|zon|0|5|lk|nv|t
+Pyrus communis 'Conference'|Peer|Boom|400-700|apr|wit|zon|0|5|lk|nv|t
+Quercus petraea|Wintereik|Boom|2000-3000|mei|groen|zon|0|5|zl|dn|sb
+Quercus rubra|Amerikaanse eik|Boom|2000-2500|mei|groen|zon|0|4|zl|dn|sb
+Quercus ilex|Steeneik|Boom|800-1500|mei-jun|geelgroen|zon|0|7|zlk|dn|tk
+Robinia pseudoacacia|Gewone acacia|Boom|1500-2500|jun|wit|zon|0|4|zlk|dn|s
+Salix alba|Schietwilg|Boom|1500-2500|apr-mei|geel|zon|0|3|zlkv|nvt|wm
+Salix caprea|Boswilg|Boom|400-1000|mrt-apr|geel|zon tot halfschaduw|0|4|zlkv|nv|bwm
+Salix × sepulcralis 'Chrysocoma'|Treurwilg|Boom|1500-2000|apr|geel|zon|0|4|lkv|nvt|w
+Sorbus aria|Meelbes|Boom|800-1500|mei|wit|zon|0|5|zlk|dn|ts
+Sorbus intermedia|Zweedse lijsterbes|Boom|1000-1500|mei|wit|zon|0|4|zlk|dn|sk
+Tilia platyphyllos|Zomerlinde|Boom|2500-3500|jun|geelwit|zon tot halfschaduw|0|4|lk|nv|sb
+Tilia × europaea|Hollandse linde|Boom|2500-3500|jun-jul|geelwit|zon tot halfschaduw|0|4|zlk|nv|s
+Ulmus minor|Gladde iep|Boom|2000-3000|mrt|rood|zon|0|5|lk|nv|skb
+Zelkova serrata|Japanse zelkova|Boom|1500-2000|apr|groen|zon|0|5|zlk|n|s
+Abelia × grandiflora|Abelia|Heester|100-180|jul-okt|witroze|zon|2|7|zlk|n|tp
+Aronia melanocarpa|Zwarte appelbes|Heester|100-200|mei|wit|zon tot halfschaduw|2|3|zlkv|nvt|tw
+Aucuba japonica 'Variegata'|Broodboom|Heester|100-200|apr-mei|paarsbruin|halfschaduw tot schaduw|2|7|zlk|nv|tsp
+Berberis thunbergii 'Atropurpurea'|Japanse zuurbes|Heester|100-150|mei|geel|zon|3|4|zlk|dn|ts
+Berberis julianae|Zuurbes|Heester|150-250|mei|geel|zon tot halfschaduw|1|6|zlk|n|ts
+Calluna vulgaris|Struikhei|Heester|20-60|aug-okt|lilaroze|zon|9|4|zv|dnv|tmrp
+Camellia japonica|Camelia|Heester|150-300|mrt-mei|roze/wit|halfschaduw|1|7|zv|nv|tp
+Caryopteris × clandonensis 'Heavenly Blue'|Blauwe spirea|Heester|80-100|aug-okt|blauw|zon|4|6|zl|dn|tp
+Ceanothus thyrsiflorus var. repens|Amerikaanse sering|Heester|60-100|mei-jun|blauw|zon|2|8|zl|dn|tk
+Cytisus scoparius|Brem|Heester|100-200|mei-jun|geel|zon|2|6|z|dn|mkt
+Daphne mezereum|Peperboompje|Heester|80-120|feb-mrt|roze|halfschaduw|3|4|lk|nv|tb
+Elaeagnus × submacrophylla|Olijfwilg|Heester|200-300|okt-nov|wit|zon tot halfschaduw|1|7|zlk|dn|tksp
+Enkianthus campanulatus|Pronkklokje|Heester|150-250|mei-jun|roomroze|halfschaduw|1|5|zv|nv|t
+Erica carnea|Winterheide|Heester|15-30|dec-apr|roze|zon tot halfschaduw|11|5|zlv|nv|tpr
+Erica tetralix|Gewone dophei|Heester|20-50|jun-sep|roze|zon|9|4|zv|vt|m
+Escallonia 'Apple Blossom'|Escallonia|Heester|100-200|jun-okt|roze|zon|2|8|zlk|n|tk
+Euonymus fortunei 'Emerald 'n Gold'|Kruipkardinaalsmuts|Heester|30-60|jun-jul|groenwit|zon tot schaduw|6|5|zlk|nv|tsp
+Exochorda × macrantha 'The Bride'|Parelstruik|Heester|100-150|apr-mei|wit|zon tot halfschaduw|2|5|zlk|n|t
+Fatsia japonica|Vingerplant|Heester|150-250|okt-nov|wit|halfschaduw tot schaduw|1|8|zlk|nv|tp
+Forsythia × intermedia|Chinees klokje|Heester|200-300|mrt-apr|geel|zon tot halfschaduw|1|5|zlk|n|t
+Frangula alnus|Sporkehout|Heester|200-400|mei-sep|groenwit|zon tot halfschaduw|1|3|zlv|nvt|bwm
+Fuchsia magellanica|Winterharde fuchsia|Heester|80-150|jul-okt|roodpaars|halfschaduw|3|7|zlk|nv|tp
+Hibiscus syriacus|Altheastruik|Heester|150-300|aug-sep|paars/wit|zon|1|5|zlk|n|tp
+Hippophae rhamnoides|Duindoorn|Heester|200-400|apr|groen|zon|1|3|z|dn|km
+Hypericum 'Hidcote'|Hertshooi|Heester|80-120|jul-sep|geel|zon tot halfschaduw|3|6|zlk|dn|ts
+Ilex aquifolium|Hulst|Heester|300-1000|mei-jun|wit|zon tot schaduw|1|6|zlk|nv|tb
+Jasminum nudiflorum|Winterjasmijn|Heester|150-300|dec-mrt|geel|zon tot halfschaduw|1|6|zlk|n|t
+Kerria japonica 'Pleniflora'|Ranonkelstruik|Heester|150-200|apr-mei|geel|zon tot halfschaduw|2|5|zlk|n|t
+Leucothoe fontanesiana|Druifheide|Heester|80-120|mei-jun|wit|halfschaduw tot schaduw|4|5|zv|nv|tp
+Lonicera nitida|Struikkamperfoelie|Heester|80-150|mei|roomwit|zon tot halfschaduw|4|7|zlk|n|ts
+Nandina domestica|Hemelse bamboe|Heester|100-150|jun-jul|wit|zon tot halfschaduw|3|7|zlk|n|tp
+Perovskia atriplicifolia 'Blue Spire'|Russische salie|Heester|80-120|jul-sep|blauwpaars|zon|5|5|zl|d|tskr
+Photinia × fraseri 'Red Robin'|Glansmispel|Heester|200-300|mei-jun|wit|zon tot halfschaduw|1|7|zlk|n|tsp
+Physocarpus opulifolius 'Diabolo'|Blaasspirea|Heester|200-250|jun-jul|witroze|zon|1|3|zlk|nv|ts
+Pyracantha coccinea|Vuurdoorn|Heester|200-400|mei-jun|wit|zon tot halfschaduw|1|6|zlk|dn|ts
+Rhamnus cathartica|Wegedoorn|Heester|200-500|mei-jun|groen|zon tot halfschaduw|1|3|lk|nv|bkm
+Rhododendron 'Cunningham's White'|Rododendron|Heester|150-250|mei|wit|halfschaduw|1|5|zv|nv|tb
+Rhododendron luteum|Pontische azalea|Heester|150-250|mei|geel|halfschaduw|1|5|zv|nv|tb
+Ribes nigrum|Zwarte bes|Heester|100-150|apr-mei|groen|zon tot halfschaduw|1|4|lk|nv|t
+Ribes uva-crispa|Kruisbes|Heester|80-150|apr|groen|zon tot halfschaduw|1|4|zlk|n|tb
+Rubus idaeus|Framboos|Heester|100-200|mei-aug|wit|zon tot halfschaduw|4|3|zlk|nv|tb
+Salix purpurea|Bittere wilg|Heester|200-400|mrt-apr|roodpaars|zon|1|4|zlkv|nvt|wm
+Salix rosmarinifolia|Rozemarijnwilg|Heester|80-150|apr-mei|geel|zon|3|4|zlkv|nv|tp
+Santolina chamaecyparissus|Heiligenbloem|Heester|30-50|jul-aug|geel|zon|7|7|zl|d|tkrp
+Stewartia pseudocamellia|Schijncamelia|Heester|400-800|jul|wit|halfschaduw|0|5|zlv|nv|t
+Symphoricarpos albus|Sneeuwbes|Heester|100-200|jun-sep|roze|zon tot schaduw|2|3|zlk|dnv|ts
+Tamarix ramosissima|Tamarisk|Heester|200-400|jul-sep|roze|zon|1|4|zl|dn|tk
+Ulex europaeus|Gaspeldoorn|Heester|100-200|apr-jun|geel|zon|2|7|z|dn|mk
+Vaccinium corymbosum|Blauwe bes|Heester|100-200|mei|wit|zon tot halfschaduw|1|4|zv|nv|tp
+Vaccinium myrtillus|Blauwe bosbes|Heester|20-50|apr-jun|groenroze|halfschaduw|9|3|zv|nv|bm
+Viburnum davidii|Sneeuwbal|Heester|50-80|jun|wit|halfschaduw|3|7|zlk|nv|tsp
+Viburnum lantana|Wollige sneeuwbal|Heester|200-400|mei-jun|wit|zon tot halfschaduw|1|4|lk|dn|tbm
+Viburnum plicatum 'Mariesii'|Japanse sneeuwbal|Heester|150-250|mei-jun|wit|zon tot halfschaduw|1|5|zlk|nv|t
+Rosa 'New Dawn'|Klimroos|Roos|250-400|jun-okt|lichtroze|zon|0|5|lk|n|t
+Rosa 'The Fairy'|Bodembedekkende roos|Roos|50-70|jun-okt|roze|zon|5|5|lk|n|tsp
+Rosa rubiginosa|Egelantier|Roos|200-300|jun|roze|zon|1|4|zlk|dn|bkm
+Rosa 'Gertrude Jekyll'|Engelse roos|Roos|120-150|jun-okt|roze|zon|3|5|lk|n|t
+Akebia quinata|Klimbes|Klimplant|400-800|apr-mei|paarsbruin|zon tot halfschaduw|0|5|zlk|n|t
+Campsis × tagliabuana 'Madame Galen'|Trompetbloem|Klimplant|300-600|jul-sep|oranjerood|zon|0|6|zlk|n|t
+Clematis 'Jackmanii'|Bosrank|Klimplant|200-400|jun-sep|paars|zon tot halfschaduw|0|4|zlk|nv|tp
+Clematis vitalba|Gewone bosrank|Klimplant|500-1500|jul-sep|roomwit|zon tot halfschaduw|0|4|lk|nv|bm
+Fallopia baldschuanica|Chinese bruidssluier|Klimplant|600-1200|jul-okt|wit|zon tot halfschaduw|0|5|zlk|dn|ts
+Humulus lupulus|Hop|Klimplant|400-800|jul-aug|groengeel|zon tot halfschaduw|0|4|zlk|nv|tbw
+Lonicera henryi|Groenblijvende kamperfoelie|Klimplant|300-500|jun-jul|geelrood|zon tot halfschaduw|0|5|zlk|nv|ts
+Parthenocissus quinquefolia|Vijfbladige wingerd|Klimplant|tot 1500|jun-jul|groen|zon tot halfschaduw|0|4|zlk|dn|ts
+Vitis vinifera|Druif|Klimplant|300-800|jun|groen|zon|0|6|zlk|dn|t
+Acanthus mollis|Berenklauw|Vaste plant|80-120|jul-aug|witpaars|zon tot halfschaduw|3|7|zlk|n|t
+Achillea filipendulina 'Gold Plate'|Duizendblad|Vaste plant|100-120|jul-sep|geel|zon|5|4|zlk|dn|t
+Agapanthus 'Headbourne Hybrids'|Afrikaanse lelie|Vaste plant|60-90|jul-aug|blauw|zon|6|7|zl|n|tkp
+Alcea rosea|Stokroos|Vaste plant|150-220|jul-sep|gemengd|zon|4|4|zlk|dn|ts
+Anaphalis triplinervis|Siberische edelweiss|Vaste plant|30-50|jul-sep|wit|zon|8|4|zl|n|t
+Anemone hupehensis 'Praecox'|Herfstanemoon|Vaste plant|70-90|jul-okt|roze|zon tot halfschaduw|6|5|zlk|nv|t
+Anthemis tinctoria|Gele kamille|Vaste plant|50-80|jun-sep|geel|zon|7|4|zlk|dn|tm
+Armeria maritima|Engels gras|Vaste plant|15-25|mei-jul|roze|zon|12|4|zl|dn|tkr
+Artemisia 'Powis Castle'|Alsem|Vaste plant|50-70|aug-sep|geel|zon|5|7|zl|d|tkr
+Aster novae-angliae 'Andenken an Alma Pötschke'|Herfstaster|Vaste plant|90-120|sep-okt|roze|zon|5|4|zlk|nv|t
+Aster divaricatus|Sneeuwsteraster|Vaste plant|50-70|aug-okt|wit|zon tot schaduw|7|4|zlk|dn|tb
+Aubrieta 'Royal Blue'|Blauwkussen|Vaste plant|5-15|apr-mei|blauwpaars|zon|11|5|zlk|dn|tr
+Baptisia australis|Indigolupine|Vaste plant|90-120|jun-jul|blauw|zon|3|4|zlk|dn|t
+Campanula glomerata|Kluwenklokje|Vaste plant|30-60|jun-jul|paars|zon tot halfschaduw|8|4|zlk|n|tm
+Campanula persicifolia|Prachtklokje|Vaste plant|70-100|jun-aug|blauw|zon tot halfschaduw|8|4|zlk|n|tb
+Campanula poscharskyana|Kruipklokje|Vaste plant|10-20|jun-sep|lilablauw|zon tot halfschaduw|9|4|zlk|n|tr
+Centaurea montana|Bergkorenbloem|Vaste plant|40-50|mei-jul|blauw|zon tot halfschaduw|7|3|zlk|n|t
+Cerastium tomentosum|Viltige hoornbloem|Vaste plant|10-20|mei-jun|wit|zon|9|3|zl|d|tr
+Ceratostigma plumbaginoides|Loodkruid|Bodembedekker|20-30|aug-okt|blauw|zon tot halfschaduw|9|6|zlk|dn|tr
+Cimicifuga racemosa|Zilverkaars|Vaste plant|150-200|jul-aug|wit|halfschaduw|4|4|lkv|nv|tb
+Convallaria majalis|Lelietje-van-dalen|Bodembedekker|15-25|mei|wit|halfschaduw tot schaduw|11|3|zlk|nv|tb
+Crocosmia 'Lucifer'|Montbretia|Vaste plant|80-110|jul-aug|rood|zon|8|6|zlk|n|t
+Delphinium 'Black Knight'|Ridderspoor|Vaste plant|140-180|jun-jul|donkerblauw|zon|4|4|lk|nv|t
+Dianthus deltoides|Steenanjer|Vaste plant|15-25|jun-sep|roze|zon|11|4|zl|dn|trm
+Dicentra spectabilis|Gebroken hartje|Vaste plant|60-80|mei-jun|roze|halfschaduw|5|3|zlk|nv|t
+Echinacea 'White Swan'|Zonnehoed|Vaste plant|60-80|jul-sep|wit|zon|7|4|zlk|n|t
+Erigeron karvinskianus|Muurfijnstraal|Vaste plant|15-30|mei-okt|witroze|zon|9|7|zlk|dn|trsp
+Euphorbia characias subsp. wulfenii|Wolfsmelk|Vaste plant|80-120|apr-jun|geelgroen|zon|3|7|zlk|dn|tk
+Euphorbia griffithii 'Fireglow'|Wolfsmelk|Vaste plant|60-90|mei-jul|oranjerood|zon tot halfschaduw|6|5|zlk|n|t
+Filipendula ulmaria|Moerasspirea|Vaste plant|80-150|jun-aug|roomwit|zon tot halfschaduw|5|3|lkv|vt|wm
+Gaillardia aristata|Kokardebloem|Vaste plant|50-70|jun-sep|geelrood|zon|8|3|zl|dn|t
+Geranium × cantabrigiense 'Biokovo'|Ooievaarsbek|Bodembedekker|20-30|mei-jul|witroze|zon tot halfschaduw|9|5|zlk|dn|ts
+Geranium phaeum|Donkere ooievaarsbek|Vaste plant|50-70|mei-jul|donkerpaars|halfschaduw|7|5|zlk|nv|tb
+Geranium sanguineum|Bloedooievaarsbek|Vaste plant|20-40|mei-aug|paarsroze|zon tot halfschaduw|8|4|zlk|dn|trm
+Gypsophila paniculata|Gipskruid|Vaste plant|80-100|jul-aug|wit|zon|4|4|zl|dn|t
+Helianthus 'Lemon Queen'|Vaste zonnebloem|Vaste plant|150-200|aug-okt|lichtgeel|zon|3|4|zlk|nv|t
+Heliopsis helianthoides|Zonneoog|Vaste plant|100-150|jul-sep|geel|zon|5|4|zlk|n|t
+Hosta 'Halcyon'|Hartlelie|Vaste plant|35-50|jul-aug|lila|halfschaduw tot schaduw|7|3|zlkv|nv|tp
+Houttuynia cordata 'Chameleon'|Moerasanemoon|Bodembedekker|20-40|jun-jul|wit|zon tot halfschaduw|9|5|lkv|vt|tw
+Iberis sempervirens|Scheefbloem|Vaste plant|20-30|apr-mei|wit|zon|9|5|zlk|dn|tr
+Iris germanica|Baardiris|Vaste plant|60-100|mei-jun|gemengd|zon|7|4|zlk|dn|t
+Kniphofia 'Alcazar'|Vuurpijl|Vaste plant|80-110|jul-sep|oranjerood|zon|5|6|zl|n|t
+Lamprocapnos spectabilis 'Alba'|Wit gebroken hartje|Vaste plant|60-80|mei-jun|wit|halfschaduw|5|3|zlk|nv|t
+Ligularia przewalskii|Kruiskruid|Vaste plant|120-160|jul-aug|geel|halfschaduw|4|4|lkv|vt|tw
+Limonium latifolium|Lamsoor|Vaste plant|50-70|jul-sep|lila|zon|6|5|zl|dn|tk
+Liriope muscari|Leliegras|Vaste plant|30-40|aug-okt|paars|halfschaduw tot schaduw|9|6|zlk|n|tsp
+Lobelia cardinalis|Kardinaalsbloem|Vaste plant|70-100|jul-sep|rood|zon tot halfschaduw|7|5|lkv|vt|tw
+Lupinus polyphyllus|Vaste lupine|Vaste plant|80-120|jun-jul|gemengd|zon|5|4|zl|n|t
+Lychnis coronaria|Prikneus|Vaste plant|50-80|jun-aug|karmijnroze|zon|8|4|zl|dn|t
+Lychnis flos-cuculi|Echte koekoeksbloem|Vaste plant|40-70|mei-jul|roze|zon tot halfschaduw|9|4|zlkv|nvt|wm
+Lysimachia clethroides|Wederik|Vaste plant|60-90|jul-aug|wit|zon tot halfschaduw|6|3|zlk|nv|t
+Lysimachia nummularia|Penningkruid|Bodembedekker|5-10|jun-aug|geel|zon tot halfschaduw|9|4|zlkv|nvt|twb
+Macleaya cordata|Pluimpapaver|Vaste plant|180-250|jul-aug|roomwit|zon|2|4|zlk|n|t
+Malva moschata|Muskuskaasjeskruid|Vaste plant|50-80|jul-sep|roze|zon|7|4|zlk|dn|tm
+Mentha × piperita|Pepermunt|Kruid|40-80|jul-sep|lila|zon tot halfschaduw|7|4|zlkv|nv|tp
+Oenothera fruticosa|Teunisbloem|Vaste plant|40-60|jun-aug|geel|zon|7|4|zlk|dn|t
+Omphalodes verna|Amerikaantje|Bodembedekker|15-20|apr-mei|blauw|halfschaduw|9|5|zlk|nv|tb
+Papaver orientale|Oosterse papaver|Vaste plant|60-90|mei-jun|rood|zon|5|3|zlk|dn|t
+Persicaria bistorta 'Superba'|Adderwortel|Vaste plant|60-80|mei-aug|roze|zon tot halfschaduw|6|4|zlkv|nvt|tw
+Phlox subulata|Kruipphlox|Vaste plant|10-15|apr-mei|roze/paars|zon|9|3|zl|dn|tr
+Platycodon grandiflorus|Ballonklokje|Vaste plant|40-60|jul-aug|blauw|zon tot halfschaduw|8|4|zlk|n|tp
+Polemonium caeruleum|Jakobsladder|Vaste plant|50-80|mei-jul|blauw|zon tot halfschaduw|7|3|zlk|nv|t
+Polygonatum multiflorum|Gewone salomonszegel|Vaste plant|50-80|mei-jun|wit|halfschaduw tot schaduw|8|4|zlk|nv|tb
+Primula veris|Gulden sleutelbloem|Vaste plant|15-25|apr-mei|geel|zon tot halfschaduw|9|4|lk|nv|tm
+Primula vulgaris|Stengelloze sleutelbloem|Vaste plant|10-15|mrt-apr|lichtgeel|halfschaduw|11|5|lk|nv|tb
+Prunella grandiflora|Grote brunel|Vaste plant|15-25|jun-aug|paars|zon tot halfschaduw|9|5|zlk|nv|t
+Rodgersia aesculifolia|Kijkblad|Vaste plant|90-130|jun-jul|wit|halfschaduw|3|5|lkv|vt|tw
+Salvia pratensis|Veldsalie|Vaste plant|40-60|mei-jul|blauwpaars|zon|8|4|zlk|dn|tm
+Saponaria officinalis|Zeepkruid|Vaste plant|50-80|jul-sep|lichtroze|zon|7|3|zlk|dn|tm
+Saxifraga × arendsii|Steenbreek|Vaste plant|10-15|apr-mei|roze/wit|halfschaduw|11|4|zl|n|trp
+Scabiosa columbaria|Duifkruid|Vaste plant|30-60|jul-okt|lilablauw|zon|8|5|zlk|dn|tm
+Sedum acre|Muurpeper|Vaste plant|5-10|jun-jul|geel|zon|16|3|z|d|rkm
+Sedum spurium|Roze vetkruid|Bodembedekker|10-15|jul-aug|roze|zon|12|3|zlk|dn|trs
+Sempervivum tectorum|Huislook|Vaste plant|5-20|jun-jul|roze|zon|16|3|z|d|rp
+Sidalcea 'Party Girl'|Griekse malva|Vaste plant|70-90|jul-aug|roze|zon|7|5|zlk|n|t
+Silene dioica|Dagkoekoeksbloem|Vaste plant|40-80|mei-aug|roze|zon tot halfschaduw|7|4|zlk|nv|tbm
+Solidago 'Goldenmosa'|Guldenroede|Vaste plant|60-80|aug-sep|geel|zon|6|4|zlk|n|t
+Symphytum grandiflorum|Smeerwortel|Bodembedekker|20-40|apr-jun|roomgeel|halfschaduw tot schaduw|7|4|zlk|nv|tb
+Teucrium × lucidrys|Gamander|Vaste plant|20-40|jul-sep|roze|zon|9|5|zlk|dn|tr
+Tradescantia × andersoniana|Eendagsbloem|Vaste plant|40-60|jun-sep|blauwpaars|zon tot halfschaduw|7|4|zlk|nv|t
+Tricyrtis hirta|Armeluisorchidee|Vaste plant|50-80|sep-okt|wit met paars|halfschaduw|7|5|lkv|nv|tb
+Trollius europaeus|Kogelbloem|Vaste plant|40-60|mei-jun|geel|zon tot halfschaduw|7|3|lkv|nvt|tw
+Valeriana officinalis|Echte valeriaan|Vaste plant|80-150|jun-aug|witroze|zon tot halfschaduw|6|4|lkv|nvt|twm
+Verbascum nigrum|Zwarte toorts|Vaste plant|80-120|jun-sep|geel|zon|6|4|zlk|dn|tm
+Verbena hastata|IJzerhard|Vaste plant|90-130|jul-sep|blauwpaars|zon|7|4|zlk|nv|tw
+Veronica longifolia|Lange ereprijs|Vaste plant|60-120|jul-sep|blauw|zon|7|4|lkv|nv|tw
+Viola odorata|Maarts viooltje|Bodembedekker|10-15|mrt-apr|paars|halfschaduw|11|5|zlk|nv|tb
+Briza media|Bevertjes|Gras|30-50|mei-jul|groenbruin|zon|9|4|zlk|dn|tm
+Calamagrostis brachytricha|Diamantgras|Gras|90-130|aug-okt|zilverroze|zon tot halfschaduw|4|4|zlk|nv|t
+Carex oshimensis 'Evergold'|Zegge|Gras|20-30|mei|bruin|halfschaduw tot schaduw|9|5|zlk|nv|tsp
+Carex testacea|Oranje zegge|Gras|30-50|jun-jul|bruin|zon tot halfschaduw|8|7|zlk|nv|tp
+Chasmanthium latifolium|Platte aar|Gras|70-100|aug-okt|groenbruin|zon tot halfschaduw|6|5|zlk|nv|t
+Cortaderia selloana|Pampasgras|Gras|200-300|sep-okt|roomwit|zon|1|7|zl|dn|t
+Fargesia murielae|Niet-woekerende bamboe|Gras|200-350|||halfschaduw|1|5|zlk|nv|tp
+Fargesia rufa|Niet-woekerende bamboe|Gras|180-250|||zon tot halfschaduw|1|5|zlk|nv|tp
+Imperata cylindrica 'Red Baron'|Japans bloedgras|Gras|30-50|||zon|9|6|zlk|nv|tp
+Luzula sylvatica|Grote veldbies|Gras|30-60|apr-jun|bruin|halfschaduw tot schaduw|8|4|zlv|nv|tb
+Melica ciliata|Wimperparelgras|Gras|40-60|mei-jul|roomwit|zon|8|5|zlk|dn|tr
+Miscanthus sinensis 'Malepartus'|Prachtriet|Gras|180-220|aug-okt|roodbruin|zon|1|5|zlk|nv|t
+Miscanthus sinensis 'Kleine Silberspinne'|Prachtriet|Gras|120-150|aug-okt|zilverroze|zon|3|5|zlk|nv|t
+Molinia caerulea subsp. arundinacea 'Transparent'|Hoog pijpenstrootje|Gras|160-200|jul-okt|geelbruin|zon tot halfschaduw|3|4|zlk|nv|t
+Pennisetum orientale 'Karley Rose'|Lampenpoetsersgras|Gras|70-100|jul-okt|roze|zon|5|6|zlk|n|t
+Panicum virgatum 'Shenandoah'|Vingergras|Gras|90-120|jul-sep|roodbruin|zon|5|4|zlk|dn|t
+Sporobolus heterolepis|Prairiedropzaad|Gras|50-80|aug-okt|bruinroze|zon|6|3|zlk|dn|t
+Stipa gigantea|Reuzenvedergras|Gras|150-220|jun-aug|goudgeel|zon|2|6|zl|dn|t
+Blechnum spicant|Dubbelloof|Varen|25-50|||halfschaduw tot schaduw|8|5|zlv|nv|tb
+Dryopteris erythrosora|Rode sluiervaren|Varen|40-60|||halfschaduw tot schaduw|7|6|zlk|nv|t
+Osmunda regalis|Koningsvaren|Varen|100-180|||halfschaduw|2|3|zlkv|vt|twb
+Polypodium vulgare|Gewone eikvaren|Varen|15-40|||halfschaduw tot schaduw|9|4|zl|dn|tbr
+Allium giganteum|Reuzenui|Bolgewas|100-150|jun-jul|paars|zon|9|5|zlk|dn|t
+Allium ursinum|Daslook|Bolgewas|20-35|apr-jun|wit|halfschaduw tot schaduw|25|4|lk|nv|tb
+Anemone blanda|Oosterse anemoon|Bolgewas|10-15|mrt-apr|blauw/wit|zon tot halfschaduw|60|5|zlk|n|t
+Chionodoxa luciliae|Sneeuwroem|Bolgewas|10-15|mrt-apr|blauw|zon tot halfschaduw|100|3|zlk|n|t
+Colchicum autumnale|Herfsttijloos|Bolgewas|10-25|sep-okt|lilaroze|zon tot halfschaduw|20|4|lk|nv|tm
+Corydalis solida|Vingerhelmbloem|Bolgewas|10-20|mrt-apr|paarsroze|halfschaduw|50|4|zlk|nv|tb
+Crocus vernus|Bonte krokus|Bolgewas|10-15|mrt|gemengd|zon|80|3|zlk|n|tm
+Cyclamen coum|Vroegbloeiende cyclaam|Bolgewas|5-10|jan-mrt|roze|halfschaduw|25|5|zlk|n|tb
+Cyclamen hederifolium|Napolitaanse cyclaam|Bolgewas|10-15|aug-okt|roze|halfschaduw|25|5|zlk|n|tb
+Dahlia 'Bishop of Llandaff'|Dahlia|Bolgewas|80-110|jul-okt|rood|zon|4|9|zlk|n|tp
+Fritillaria imperialis|Keizerskroon|Bolgewas|70-100|apr-mei|oranje|zon|9|5|zlk|n|t
+Fritillaria meleagris|Wilde kievitsbloem|Bolgewas|20-35|apr-mei|paarswit geblokt|zon tot halfschaduw|50|4|lkv|nvt|twm
+Gladiolus communis subsp. byzantinus|Winterharde gladiool|Bolgewas|50-80|mei-jun|purperroze|zon|25|6|zl|dn|t
+Hyacinthoides non-scripta|Wilde hyacint|Bolgewas|20-40|apr-mei|blauw|halfschaduw|50|5|zlk|nv|tb
+Hyacinthus orientalis|Hyacint|Bolgewas|20-30|mrt-apr|gemengd|zon|36|5|zlk|n|tsp
+Ipheion uniflorum|Voorjaarsster|Bolgewas|15-20|mrt-mei|lichtblauw|zon tot halfschaduw|80|6|zlk|n|tr
+Iris reticulata|Dwergiris|Bolgewas|10-15|feb-mrt|blauwpaars|zon|100|5|zl|dn|trp
+Leucojum aestivum|Zomerklokje|Bolgewas|35-60|apr-mei|wit|zon tot halfschaduw|20|4|lkv|vt|tw
+Lilium martagon|Turkse lelie|Bolgewas|90-150|jun-jul|paarsroze|halfschaduw|9|4|lk|n|tb
+Narcissus poeticus var. recurvus|Dichtersnarcis|Bolgewas|30-45|mei|wit|zon tot halfschaduw|50|4|zlk|nv|tm
+Narcissus pseudonarcissus|Wilde narcis|Bolgewas|20-35|mrt-apr|geel|zon tot halfschaduw|50|4|zlk|nv|tbm
+Ornithogalum umbellatum|Gewone vogelmelk|Bolgewas|15-25|apr-mei|wit|zon tot halfschaduw|80|5|zlk|nv|tm
+Tulipa sylvestris|Bostulp|Bolgewas|20-35|apr-mei|geel|zon tot halfschaduw|50|5|lk|n|tb
+Tulipa tarda|Wilde tulp|Bolgewas|10-15|apr-mei|geelwit|zon|80|4|zl|dn|tr
+Foeniculum vulgare|Venkel|Kruid|120-180|jul-sep|geel|zon|5|5|zlk|dn|t
+Melissa officinalis|Citroenmelisse|Kruid|50-80|jun-aug|wit|zon tot halfschaduw|7|4|zlk|n|tp
+Mentha spicata|Aarmunt|Kruid|40-80|jul-sep|lila|zon tot halfschaduw|7|4|zlkv|nv|tp
+Petroselinum crispum|Peterselie|Kruid|20-40|jun-jul|geelgroen|zon tot halfschaduw|16|5|lk|nv|tp
+Ocimum basilicum|Basilicum|Kruid|20-50|jul-sep|wit|zon|16|10|zl|n|p
+Butomus umbellatus|Zwanenbloem|Waterplant|60-120|jun-aug|roze|zon|5|5|lk|t|w
+Hippuris vulgaris|Lidsteng|Waterplant|20-50|mei-aug|groen|zon|9|4|zlkv|t|w
+Menyanthes trifoliata|Waterdrieblad|Waterplant|15-30|mei-jun|wit|zon|9|3|zlv|t|w
+Mentha aquatica|Watermunt|Waterplant|30-70|jul-okt|lila|zon tot halfschaduw|7|4|zlkv|vt|w
+Myosotis scorpioides|Moerasvergeet-mij-nietje|Waterplant|20-40|mei-sep|blauw|zon tot halfschaduw|9|4|zlkv|vt|w
+Nymphaea alba|Witte waterlelie|Waterplant|drijvend|jun-sep|wit|zon|1|4|zlkv|t|w
+Nuphar lutea|Gele plomp|Waterplant|drijvend|mei-aug|geel|zon tot halfschaduw|1|4|zlkv|t|w
+Phragmites australis|Riet|Waterplant|150-300|jul-okt|bruinpaars|zon|4|3|zlkv|vt|wk
+Pontederia cordata|Moerashyacint|Waterplant|50-90|jul-sep|blauw|zon|5|4|lk|t|w
+Sagittaria sagittifolia|Pijlkruid|Waterplant|30-80|jun-aug|wit|zon|7|5|lk|t|w
+Typha angustifolia|Kleine lisdodde|Waterplant|120-200|jun-jul|bruin|zon|4|3|zlkv|t|w
+Begonia semperflorens|Waterbegonia|Eenjarig|15-30|mei-okt|roze/wit/rood|zon tot halfschaduw|25|10|zl|nv|tsp
+Calendula officinalis|Goudsbloem|Eenjarig|30-50|jun-okt|oranje|zon|12|10|zlk|n|tp
+Centaurea cyanus|Korenbloem|Eenjarig|40-80|jun-aug|blauw|zon|16|10|zl|dn|tm
+Helianthus annuus|Zonnebloem|Eenjarig|100-300|jul-sep|geel|zon|5|10|zlk|nv|t
+Lobularia maritima|Zilverschildzaad|Eenjarig|10-20|jun-okt|wit|zon|16|10|zl|dn|trp
+Nigella damascena|Juffertje-in-het-groen|Eenjarig|30-50|jun-aug|blauw|zon|16|10|zl|n|t
+Papaver rhoeas|Grote klaproos|Eenjarig|30-60|mei-jul|rood|zon|16|10|zlk|dn|tm
+Pelargonium zonale|Staande geranium|Eenjarig|30-50|mei-okt|rood/roze|zon|16|10|zl|n|tp
+Petunia × atkinsiana|Petunia|Eenjarig|20-40|mei-okt|gemengd|zon|12|10|zl|nv|tp
+Tagetes patula|Afrikaantje|Eenjarig|20-35|mei-okt|geeloranje|zon|20|10|zlk|n|tsp
+Tropaeolum majus|Oost-Indische kers|Eenjarig|30-200|jun-okt|oranje|zon tot halfschaduw|5|10|zl|n|tp
+Zinnia elegans|Zinnia|Eenjarig|40-80|jul-okt|gemengd|zon|12|10|zlk|n|t
+Rubus fruticosus|Gewone braam|Heester|100-300|mei-aug|wit|zon tot halfschaduw|1|5|zlk|dnv|tbm

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="nl">
+<head><meta charset="utf-8"><title>Beplantingslijst</title><link rel="stylesheet" href="stijl.css"></head>
+<body>
+<header>
+  <nav role="tablist">
+    <button role="tab" id="tab-zoek" aria-controls="p-zoek">Planten zoeken</button>
+    <button role="tab" id="tab-lijst" aria-controls="p-lijst">Mijn lijst <span id="teller"></span></button>
+  </nav>
+  <div id="bestand"></div>
+  <div class="acties">
+    <button id="nieuw">Nieuw</button><button id="open">Openen</button><button id="bewaar">Opslaan</button><button id="bewaarals">Opslaan als</button>
+    <button id="uitleg">Uitleg</button><button id="instel">Instellingen</button><button id="over">Over</button><button id="export" class="hoofd">Exporteren</button>
+  </div>
+</header>
+
+<main id="p-zoek" role="tabpanel">
+  <aside id="filters" aria-label="Filters"></aside>
+  <section id="resultaten">
+    <div class="zoekbalk"><input id="zoek" type="search" disabled placeholder="Plantendatabank laden…" aria-label="Plant zoeken" autocomplete="off" spellcheck="false">
+      <button id="eigenplant">Eigen plant toevoegen</button></div>
+    <div class="meta"><span id="aantalgevonden"></span><button id="wisfilters" class="tekst" hidden>Filters wissen</button></div>
+    <div id="hits"></div>
+  </section>
+  <section id="detail" aria-label="Plantinformatie"></section>
+</main>
+
+<main id="p-lijst" role="tabpanel" hidden>
+  <div id="project">
+    <label class="breed">Projectnaam<input data-p="naam"></label>
+    <label>Opdrachtgever<input data-p="opdrachtgever"></label>
+    <label>Locatie<input data-p="locatie"></label>
+    <label>Opgesteld door<input data-p="opsteller"></label>
+    <label>Datum<input data-p="datum" type="date"></label>
+    <label class="vol">Notities<textarea data-p="notities" rows="1"></textarea></label>
+  </div>
+  <div class="zoekbalk"><input id="snel" type="search" placeholder="Plant toevoegen: typ een naam en kies" aria-label="Plant toevoegen" autocomplete="off" spellcheck="false">
+    <button id="legerij">Lege regel</button><button id="kolommen">Kolommen</button></div>
+  <div id="tabelvak"><table id="tabel"><thead></thead><tbody></tbody><tfoot></tfoot></table><div id="leeg"></div></div>
+</main>
+
+<div id="aanvul" role="listbox" hidden></div>
+<dialog id="dlg"></dialog>
+<dialog id="groot" aria-label="Foto groot"></dialog>
+<div id="melding" role="status"></div>
+<script src="foto.js"></script>
+<script src="mini.js"></script>
+<script src="uitleg.js"></script>
+<script src="app.js"></script>
+</body></html>

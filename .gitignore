@@ -1,0 +1,9 @@
+build/bin/
+/dev
+*.exe
+*.beplanting
+node_modules/
+.idea/
+.vscode/
+.env
+client_secret*.json
